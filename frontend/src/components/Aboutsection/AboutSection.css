@@ -73,21 +73,23 @@
   display: inline-block;
   padding: 12px 28px;
   margin-top: 20px;
-  background-color: #13f052;
+  background-color: #00a651;
   color: #fff;
   font-weight: 500;
   font-size: 1rem;
-  border-radius: 6px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
   text-decoration: none;
   transition: background-color 0.3s ease;
 }
 
 .read-more-btn:hover {
-  background-color: #22da3d;
+  background-color: #008743;
 }
 
 /* Responsive */
-@media (max-width: 900px) {
+@media (max-width: 992px) {
   .about-container {
     flex-direction: column;
     text-align: center;

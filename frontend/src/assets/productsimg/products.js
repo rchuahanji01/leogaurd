@@ -37,9 +37,7 @@ import kereliomax from './Haircare/kerelio-max.png'
 import kerelokb from './Shampoo/kerelokb.png'
 import kerelof from './Shampoo/kerelof.png'
 /// ===========================skin care
-import fomingfacewash from './skincare/fomingfacewash.png'
 import ideglow1 from './skincare/ideglow.png'
-import qutifilcream from './skincare/qutifilcream.png'
 import undereyecream from './skincare/undereyecream.png'
 
 export const products = [
@@ -56,9 +54,7 @@ export const products = [
       "Suitable for all skin types",
     ],
     category: "Sunscreen",
-    images: [
-      [solgardnanogel],
-    ],
+    images: [solgardnanogel],
     createdAt: "2025-11-03T02:53:11.082Z",
   },
   {
@@ -92,9 +88,7 @@ export const products = [
       "Dermatologically tested",
     ],
     category: "Sunscreen",
-    images: [
-      beyoshade // replace with your actual image path
-    ],
+    images: [beyoshade],
     createdAt: "2025-11-03T03:02:13.922Z",
   },
 
@@ -507,41 +501,24 @@ export const products = [
   images: [kerelokb],
   createdAt: "2025-11-09T10:45:00.000Z",
 },
-// {
-//   id: "keraleo-ahf",
-//   name: "Keraleo AHF Conditioning Shampoo",
-//   ingredients:
-//     "Saw Palmetto, Biotin, Caffeine, Argan Oil, No Paraben, No Sulphate",
-//   description:
-//     "Keraleo AHF Conditioning Shampoo is a gentle, paraben- and sulphate-free formula designed to strengthen hair while improving texture and shine. Enriched with Saw Palmetto and Caffeine, it supports healthy hair growth and hydration.",
-//   indications: [
-//     "Nourishes and strengthens hair from roots to ends",
-//     "Improves scalp health and hydration",
-//     "Promotes thicker, shinier hair",
-//     "Free from parabens and sulphates",
-//   ],
-//   category: "Shampoo",
-//   images: [kerelof],
-//   createdAt: "2025-11-09T10:50:00.000Z",
-// },
+{
+  id: "keraleo-ahf",
+  name: "Keraleo AHF Conditioning Shampoo",
+  ingredients:
+    "Saw Palmetto, Biotin, Caffeine, Argan Oil, No Paraben, No Sulphate",
+  description:
+    "Keraleo AHF Conditioning Shampoo is a gentle, paraben- and sulphate-free formula designed to strengthen hair while improving texture and shine. Enriched with Saw Palmetto and Caffeine, it supports healthy hair growth and hydration.",
+  indications: [
+    "Nourishes and strengthens hair from roots to ends",
+    "Improves scalp health and hydration",
+    "Promotes thicker, shinier hair",
+    "Free from parabens and sulphates",
+  ],
+  category: "Shampoo",
+  images: [kerelof],
+  createdAt: "2025-11-09T10:50:00.000Z",
+},
 /// ====================== skin care
-  {
-    id: "qtiphil-foam",
-    name: "Qtiphil Foaming Face Wash",
-    ingredients:
-      "Advanced Skin Brightening Formula, Mineral Complex, Aloe Vera Extract",
-    description:
-      "Qtiphil Foaming Face Wash gently cleanses and brightens the skin. Formulated with a mineral complex, it revitalizes, energizes, and improves overall skin texture for a radiant glow.",
-    indications: [
-      "Cleanses and removes impurities effectively",
-      "Brightens and revitalizes dull skin",
-      "Improves skin texture and tone",
-      "Suitable for daily use on all skin types",
-    ],
-    category: "Skin Care",
-    images: [fomingfacewash],
-    createdAt: "2025-11-09T12:30:00.000Z",
-  },
    {
     id: "ideglow-serum",
     name: "IdegLow Skin Brightening Serum",
@@ -560,22 +537,6 @@ export const products = [
     createdAt: "2025-11-09T12:35:00.000Z",
   },
 
-   {
-    id: "qtiphil-cream",
-    name: "Qtiphil Advance Moisturising Cream",
-    ingredients: "Hyaluronic Acid, Ceramide, Shea Butter, Glycerin",
-    description:
-      "Qtiphil Advance Moisturising Cream provides deep hydration with Hyaluronic Acid and Ceramide. It restores skin moisture balance and helps maintain smooth, supple, and healthy-looking skin.",
-    indications: [
-      "Deeply moisturizes and nourishes skin",
-      "Improves elasticity and texture",
-      "Suitable for dry and sensitive skin",
-      "Long-lasting hydration formula",
-    ],
-    category: "Skin Care",
-    images: [qutifilcream],
-    createdAt: "2025-11-09T12:40:00.000Z",
-  },
   {
     id: "pellegard-ue",
     name: "Pellegard-UE Under Eye Cream",

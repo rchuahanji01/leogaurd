@@ -19,8 +19,8 @@ const Footer = () => {
           <h3>Quick Links</h3>
           <ul>
             <li><a href="/about">About Us</a></li>
-            <li><a href="/products">Products</a></li>
-            <li><a href="/testimonisal">Testimonials</a></li>
+            <li><a href="/ProductDisplay">Products</a></li>
+            <li><a href="/testimonials">Testimonials</a></li>
             <li><a href="/contact">Contact</a></li>
           </ul>
         </div>
@@ -29,7 +29,7 @@ const Footer = () => {
         <div className="footer-contact">
           <h3>Contact Us</h3>
           <p>Email: leogardp@gmail.com</p>
-          <p>Phone: +91 8452-803963</p>
+          <p>Phone: +91 89283-23069</p>
           <p>Address: Mumbai, India</p>
         </div>
 

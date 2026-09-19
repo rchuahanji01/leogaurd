@@ -1,4 +1,5 @@
 import React from "react";
+import { useLocation } from "react-router-dom";
 import "./Testimonial.css";
 
 const testimonials = [
@@ -23,8 +24,16 @@ const testimonials = [
 ];
 
 const Testimonial = () => {
+  // When rendered on its own route (/testimonials) it sits directly under the
+  // fixed navbar, so it needs extra breathing room; embedded on the homepage
+  // it already follows other sections and shouldn't get the extra spacing.
+  const location = useLocation();
+  const isStandalonePage = location.pathname === "/testimonials";
+
   return (
-    <section className="testimonial-section">
+    <section
+      className={`testimonial-section${isStandalonePage ? " testimonial-section--page" : ""}`}
+    >
       <h1 className="testimonial-title">What People Say</h1>
       <p className="testimonial-subtitle">
         Trusted by experts and loved by customers across India

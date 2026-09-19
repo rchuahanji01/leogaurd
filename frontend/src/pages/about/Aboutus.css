@@ -2,35 +2,30 @@
   font-family: "Poppins", sans-serif;
   color: #333;
   overflow-x: hidden;
+  margin-top: 120px;
 }
 
 /* 🌄 Hero Section */
 .aboutus-hero {
-  /* background: url("../../assets/aboutus.png") center/cover no-repeat; */
-  height: 70vh;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background: linear-gradient(120deg, #e8f5ee, #f8f9fa);
+  padding: 70px 20px;
+  text-align: center;
 }
 
 .hero-overlay {
-  /* background: rgba(0, 0, 0, 0.55); */
-  padding: 40px;
-  text-align: center;
-  color: #fff;
-  border-radius: 10px;
   max-width: 900px;
-  width: 90%;
+  margin: 0 auto;
 }
 
 .hero-overlay h1 {
-  font-size: 3rem;
+  font-size: 2.6rem;
   margin-bottom: 10px;
+  color: #004080;
 }
 
 .hero-overlay p {
-  font-size: 1.2rem;
+  font-size: 1.15rem;
+  color: #333;
 }
 
 /* 🧩 Split Layout (Desktop Default) */
@@ -164,11 +159,13 @@
 }
 
 .aboutus-btn {
+  display: inline-block;
   margin-top: 20px;
   padding: 12px 30px;
   border: none;
   border-radius: 30px;
   font-size: 1rem;
+  font-weight: 600;
   cursor: pointer;
   background: #fff;
   color: #00a651;
@@ -204,6 +201,10 @@
     font-size: 1rem;
   }
 
+  .aboutus-hero {
+    padding: 50px 20px;
+  }
+
   .hero-overlay h1 {
     font-size: 2.2rem;
   }
@@ -226,8 +227,8 @@
     font-size: 0.95rem;
   }
 
-  .hero-overlay {
-    padding: 25px;
+  .aboutus-hero {
+    padding: 35px 15px;
   }
 
   .hero-overlay h1 {
@@ -236,5 +237,9 @@
 
   .hero-overlay p {
     font-size: 0.9rem;
+  }
+
+  .split-image img {
+    max-width: 100%;
   }
 }

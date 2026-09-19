@@ -2,6 +2,14 @@
   padding: 60px 20px;
   background: #f9f9f9;
   text-align: center;
+  overflow-x: hidden;
+}
+
+/* Extra top spacing only when this section is the standalone /testimonials
+   page, so it clears the fixed navbar (matches the pattern used by other
+   standalone pages such as Contact and ProductDisplay). */
+.testimonial-section--page {
+  margin-top: 120px;
 }
 
 .testimonial-title {
@@ -73,5 +81,25 @@
   .testimonial-cards {
     flex-direction: column;
     align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonial-section {
+    padding: 40px 15px;
+  }
+
+  .testimonial-title {
+    font-size: 1.7rem;
+  }
+
+  .testimonial-subtitle {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  .testimonial-card {
+    max-width: 100%;
+    width: 100%;
   }
 }

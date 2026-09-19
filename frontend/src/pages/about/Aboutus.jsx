@@ -1,18 +1,19 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Aboutus.css";
 import AboutImg from "../../assets/aboutus.png";
-import MissionImg from "../../assets/productCard/faceScrub.jpg";
+import MissionImg from "../../assets/aboutimg.png";
 
 const Aboutus = () => {
   return (
     <div className="aboutus">
       {/* 🟢 Hero Section */}
-      {/* <section className="aboutus-hero">
+      <section className="aboutus-hero">
         <div className="hero-overlay">
           <h1>About LeoGard Pharmaceuticals</h1>
           <p>Redefining Beauty & Wellness Through Science and Care</p>
         </div>
-      </section> */}
+      </section>
 
       {/* 🧩 Our Story */}
       <section className="aboutus-split">
@@ -130,7 +131,7 @@ const Aboutus = () => {
           Partner with LeoGard Pharmaceuticals and experience the perfect blend
           of science, innovation, and care.
         </p>
-        <button className="aboutus-btn">Contact Us</button>
+        <Link to="/contact" className="aboutus-btn">Contact Us</Link>
       </section>
     </div>
   );

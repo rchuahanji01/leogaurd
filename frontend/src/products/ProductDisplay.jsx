@@ -36,9 +36,15 @@ const ProductDisplay = () => {
     <div className="product-display">
       {/* 🟢 Hero Section */}
       <div className="hero-banner">
-        <h1>
-          {category === "All" ? "All Products" : `${category} Products`}
-        </h1>
+        <div className="hero-banner-inner">
+          <h1>
+            {category === "All" ? "All Products" : `${category} Products`}
+          </h1>
+          <p className="result-count">
+            {filteredProducts.length} product
+            {filteredProducts.length !== 1 ? "s" : ""} found
+          </p>
+        </div>
       </div>
 
       {/* 🧴 Product Section */}

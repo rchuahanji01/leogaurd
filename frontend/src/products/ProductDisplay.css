@@ -1,8 +1,8 @@
 /* 🌿 Base Page */
 .product-display {
-  font-family: "Poppins", sans-serif;
-  color: #222;
-  background: #fff;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #f8f9fa;
 }
 /* 🔍 Result count */
 .result-count {
@@ -12,11 +12,12 @@
   padding: 4px 10px;
   border-radius: 6px;
   margin-top: 8px;
+  display: inline-block;
 }
 
 /* 🟢 Hero Banner */
 .hero-banner {
-  height: 150px;
+  min-height: 150px;
   background: linear-gradient(
       rgba(0, 166, 81, 0.25),
       rgba(0, 166, 81, 0.25)
@@ -29,22 +30,31 @@
   text-align: center;
   margin-top: 120px;
   margin-bottom: 20px;
+  padding: 20px;
+}
+
+.hero-banner-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .hero-banner h1 {
   font-size: 2.5rem;
   font-weight: 700;
+  color: #004080;
   background: rgba(255, 255, 255, 0.85);
   padding: 10px 25px;
   border-radius: 8px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin: 0;
 }
 
 /* 🧴 Product Section */
 .product-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 40px 60px;
+  padding: 0 20px 60px;
 }
 
 /* 💫 Product Layout – no background, no card */
@@ -67,10 +77,12 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  min-width: 0;
 }
 
 .product-image img {
-  width: 360px;
+  width: 100%;
+  max-width: 360px;
   height: auto;
   border-radius: 8px;
   transition: transform 0.4s ease;
@@ -83,12 +95,13 @@
 /* Content section */
 .product-content {
   flex: 1.5;
+  min-width: 0;
 }
 
 .product-title {
   font-size: 1.8rem;
   font-weight: 700;
-  color: #003366;
+  color: #004080;
   margin-bottom: 20px;
 }
 
@@ -121,7 +134,17 @@
 }
 
 /* 📱 Responsive */
-@media (max-width: 900px) {
+@media (max-width: 992px) {
+  /* Navbar switches to static (non-fixed) below 992px, so the hero
+     no longer needs to offset a fixed header. */
+  .hero-banner {
+    margin-top: 20px;
+  }
+
+  .product-container {
+    padding: 0 20px 50px;
+  }
+
   .product-layout,
   .product-layout.reverse {
     flex-direction: column;
@@ -131,6 +154,43 @@
   }
 
   .product-image img {
-    width: 260px;
+    max-width: 280px;
+  }
+
+  .hero-banner h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .product-display {
+    overflow-x: hidden;
+  }
+
+  .hero-banner h1 {
+    font-size: 1.5rem;
+    padding: 8px 16px;
+  }
+
+  .product-container {
+    padding: 0 16px 40px;
+  }
+
+  .product-image img {
+    max-width: 220px;
+  }
+
+  .product-title {
+    font-size: 1.4rem;
+  }
+
+  .product-content h3 {
+    font-size: 1rem;
+  }
+
+  .product-content p,
+  .product-content li {
+    font-size: 0.95rem;
+    text-align: left;
   }
 }

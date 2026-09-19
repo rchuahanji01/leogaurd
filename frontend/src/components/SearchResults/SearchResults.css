@@ -1,9 +1,29 @@
 .search-results-page {
-  font-family: "Poppins", sans-serif;
-  color: #222;
-  background: #fff;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #f8f9fa;
   margin-top: 120px;
-  padding: 40px 0;
+  padding: 20px 0 40px;
+}
+
+.search-results-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 20px;
+  text-align: center;
+}
+
+.search-results-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #004080;
+  margin: 0;
+}
+
+.result-count {
+  font-size: 1rem;
+  color: #333;
+  margin-top: 8px;
 }
 
 .no-products {
@@ -16,7 +36,7 @@
 .product-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 40px 60px;
+  padding: 0 20px 60px;
 }
 
 .product-layout {
@@ -32,8 +52,18 @@
   flex-direction: row-reverse;
 }
 
+.product-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+}
+
 .product-image img {
-  width: 360px;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
   border-radius: 8px;
   transition: transform 0.4s ease;
 }
@@ -42,10 +72,15 @@
   transform: scale(1.04);
 }
 
+.product-content {
+  flex: 1.5;
+  min-width: 0;
+}
+
 .product-content h2 {
   font-size: 1.8rem;
   font-weight: 700;
-  color: #003366;
+  color: #004080;
 }
 
 .product-content h3 {
@@ -69,14 +104,54 @@
   margin-left: 20px;
 }
 
-@media (max-width: 900px) {
-  .product-layout {
+@media (max-width: 992px) {
+  /* Navbar switches to static (non-fixed) below 992px, so the page
+     no longer needs to offset a fixed header. */
+  .search-results-page {
+    margin-top: 20px;
+  }
+
+  .product-container {
+    padding: 0 20px 50px;
+  }
+
+  .product-layout,
+  .product-layout.reverse {
     flex-direction: column;
     text-align: center;
     gap: 20px;
+    padding: 30px 0;
   }
 
   .product-image img {
-    width: 260px;
+    max-width: 280px;
+  }
+
+  .search-results-header h1 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .search-results-page {
+    overflow-x: hidden;
+  }
+
+  .product-container {
+    padding: 0 16px 40px;
+  }
+
+  .product-image img {
+    max-width: 220px;
+  }
+
+  .product-content h2 {
+    font-size: 1.4rem;
+  }
+
+  .product-content p,
+  .product-content li {
+    font-size: 0.95rem;
+    text-align: left;
   }
 }

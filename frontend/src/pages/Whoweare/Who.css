@@ -31,6 +31,8 @@
   border-radius: 12px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   width: 300px;
+  max-width: 100%;
+  box-sizing: border-box;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   animation: fadeInUp 0.8s ease forwards;
 }
@@ -50,9 +52,15 @@
 
 .learn-more {
   font-size: 0.9rem;
-  color: #1bfe4d;
+  color: #00a651;
   font-weight: bold;
   text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.learn-more:hover {
+  color: #008743;
+  text-decoration: underline;
 }
 
 .who-card:hover {
@@ -76,5 +84,15 @@
   .who-cards {
     flex-direction: column;
     align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .who-title {
+    font-size: 2rem;
+  }
+
+  .who-card {
+    width: 100%;
   }
 }
