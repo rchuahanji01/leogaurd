@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { FaWhatsapp, FaInstagram, FaLinkedinIn, FaFacebookF } from "react-icons/fa";
 import { FiMail, FiPhone, FiMapPin, FiClock } from "react-icons/fi";
-import Logo from "../../assets/logo1.png";
+import Logo from "../../assets/logo-trimmed.png";
 import { CATEGORY_DEFINITIONS } from "../../data/products";
 import "./Footer.css";
 

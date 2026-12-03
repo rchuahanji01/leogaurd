@@ -33,9 +33,10 @@
 }
 
 .lg-nav__logo {
-  height: 46px;
+  height: 58px;
   width: auto;
   object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
 }
 
 /* Desktop Links */
@@ -517,7 +518,7 @@
 
 @media (max-width: 600px) {
   .lg-nav__logo {
-    height: 38px;
+    height: 46px;
   }
 
   .lg-nav__icon-btn,

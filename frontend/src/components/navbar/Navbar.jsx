@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { NavLink, Link, useNavigate, useLocation } from "react-router-dom";
 import { FiSearch, FiChevronDown, FiMenu, FiX, FiArrowRight } from "react-icons/fi";
-import Logo from "../../assets/logo1.png";
+import Logo from "../../assets/logo-trimmed.png";
 import { CATEGORY_DEFINITIONS, getVisibleProducts } from "../../data/products";
 import "./Navbar.css";
 
