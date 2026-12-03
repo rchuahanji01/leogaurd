@@ -1,5 +1,6 @@
 import React from "react";
-import { useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
+import { FiArrowRight } from "react-icons/fi";
 import "./Testimonial.css";
 
 const testimonials = [
@@ -24,31 +25,40 @@ const testimonials = [
 ];
 
 const Testimonial = () => {
-  // When rendered on its own route (/testimonials) it sits directly under the
-  // fixed navbar, so it needs extra breathing room; embedded on the homepage
-  // it already follows other sections and shouldn't get the extra spacing.
-  const location = useLocation();
-  const isStandalonePage = location.pathname === "/testimonials";
-
   return (
-    <section
-      className={`testimonial-section${isStandalonePage ? " testimonial-section--page" : ""}`}
-    >
-      <h1 className="testimonial-title">What People Say</h1>
-      <p className="testimonial-subtitle">
-        Trusted by experts and loved by customers across India
-      </p>
+    <div className="lg-testimonials-page">
+      <section className="lg-page-hero">
+        <div className="lg-container">
+          <span className="lg-eyebrow">Testimonials</span>
+          <h1 className="lg-heading">What People Say</h1>
+          <p className="lg-lead">
+            Trusted by dermatologists, nutritionists, and customers across India.
+          </p>
+        </div>
+      </section>
 
-      <div className="testimonial-cards">
-        {testimonials.map((t, index) => (
-          <div className="testimonial-card" key={index}>
-            <p className="testimonial-feedback">“{t.feedback}”</p>
-            <h3 className="testimonial-name">{t.name}</h3>
-            <span className="testimonial-role">{t.role}</span>
+      <section className="lg-section lg-section--white">
+        <div className="lg-container">
+          <div className="lg-testimonials-grid">
+            {testimonials.map((t) => (
+              <blockquote className="lg-quote-card" key={t.name}>
+                <p>“{t.feedback}”</p>
+                <footer>
+                  <strong>{t.name}</strong>
+                  <span>{t.role}</span>
+                </footer>
+              </blockquote>
+            ))}
           </div>
-        ))}
-      </div>
-    </section>
+
+          <div className="lg-testimonials-cta">
+            <Link to="/products" className="lg-btn lg-btn--primary">
+              Explore Products <FiArrowRight aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
   );
 };
 

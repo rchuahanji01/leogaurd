@@ -1,0 +1,414 @@
+{
+  "summary": {
+    "sourceDirectory": "C:\\Users\\Admin\\Downloads\\leoimages",
+    "totalFilesScanned": 29,
+    "uniqueCanonicalFiles": 23,
+    "exactDuplicateGroups": 6,
+    "exactDuplicateFilesSkipped": 6,
+    "unverifiedAssetsCount": 0
+  },
+  "exactDuplicateGroups": [
+    {
+      "sha256": "12920e336ca0d6c455192c676b3cf8dd696b607ef9739b335e8451cc7ca82b09",
+      "canonical": "WhatsApp Image 2026-12-03 at 7.53.27 AM.jpeg",
+      "duplicates": [
+        "WhatsApp Image 2026-12-03 at 7.53.29 AM (2).jpeg"
+      ]
+    },
+    {
+      "sha256": "88719e78d51b97cb1d17a9c282e35584fd32556bcc460d85d339dba2e9869b87",
+      "canonical": "WhatsApp Image 2026-12-03 at 7.53.28 AM (1).jpeg",
+      "duplicates": [
+        "WhatsApp Image 2026-12-03 at 7.53.28 AM (3).jpeg"
+      ]
+    },
+    {
+      "sha256": "5b43ec4a550e5bc5b6f6677335a9857109d0a12955d64928c2bd3cdac13cad09",
+      "canonical": "WhatsApp Image 2026-12-03 at 7.53.28 AM.jpeg",
+      "duplicates": [
+        "WhatsApp Image 2026-12-03 at 7.53.28 AM (2).jpeg"
+      ]
+    },
+    {
+      "sha256": "fb6c82ea9c55a6f7b27906b3c36cb308c2494624b0bf7922f3af4668ee134fae",
+      "canonical": "WhatsApp Image 2026-12-03 at 7.53.31 AM (2).jpeg",
+      "duplicates": [
+        "WhatsApp Image 2026-12-03 at 7.53.31 AM (2) - Copy.jpeg"
+      ]
+    },
+    {
+      "sha256": "b0dfba6524b5642066a96f6e2a8445ee3f785e47285042f26def2725c916be79",
+      "canonical": "WhatsApp Image 2026-12-03 at 7.53.31 AM (3).jpeg",
+      "duplicates": [
+        "WhatsApp Image 2026-12-03 at 7.53.31 AM (3) - Copy.jpeg"
+      ]
+    },
+    {
+      "sha256": "c6c3632bbed040bf2ebad02147967f859df5e4c61f4611caa774fa6def86e3ab",
+      "canonical": "WhatsApp Image 2026-12-03 at 7.53.32 AM.jpeg",
+      "duplicates": [
+        "WhatsApp Image 2026-12-03 at 7.53.32 AM - Copy.jpeg"
+      ]
+    }
+  ],
+  "mappedAssets": [
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.27 AM (1).jpeg",
+      "canonicalAsset": "src/assets/catalog/qtiphil-sulphate-free-facewash.jpg",
+      "productSlug": "qtiphil-sulphate-free-facewash",
+      "productName": "Qtiphil Sulphate-Free Facewash",
+      "category": "Face Wash",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 139921,
+      "sha256": "5059760c7c09485f6bdc7d4fad5f778d5889946a7488c5b4bb9fdf8d625876f8",
+      "dhash": "02300c0cc524259b",
+      "ahash": "1f3f1f3f1f0f2f20",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.27 AM (2).jpeg",
+      "canonicalAsset": "src/assets/catalog/ideglow-ultra-gel.jpg",
+      "productSlug": "ideglow-ultra-gel",
+      "productName": "Ideglow Ultra Gel",
+      "category": "Skincare",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 150124,
+      "sha256": "86e863b6c640cb1ca5a0fe36ca40bc733524167b2016cf762174409c87bb599f",
+      "dhash": "6327341da387264f",
+      "ahash": "4f4f7f7f0f0f6f00",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.27 AM (3).jpeg",
+      "canonicalAsset": "src/assets/catalog/keraleo-ahf-conditioning-shampoo.jpg",
+      "productSlug": "keraleo-ahf-conditioning-shampoo",
+      "productName": "Keraleo AHF Conditioning Shampoo",
+      "category": "Haircare",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 145542,
+      "sha256": "3282fd5a9202f0dc583e9a91a52b64c2a787273ca7ca0bcbc405542ab775d2cc",
+      "dhash": "21302545239aa7ae",
+      "ahash": "2f3f3f5f3f3f3f00",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.27 AM (4).jpeg",
+      "canonicalAsset": "src/assets/catalog/keraleo-gold-hardgel-capsules.jpg",
+      "productSlug": "keraleo-gold-hardgel-capsules",
+      "productName": "Keraleo Gold Hardgel Capsules",
+      "category": "Nutraceuticals",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 130906,
+      "sha256": "5711ab046695b920f79221841e1a1b5c5ee9b95a9772fa84b0c046c9cbf068b9",
+      "dhash": "0ca4ac8ca48c8e2e",
+      "ahash": "3f2f3b3f3f1f1908",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.27 AM.jpeg",
+      "canonicalAsset": "src/assets/catalog/qtleomoist-daily-moisturizing-cream.jpg",
+      "productSlug": "qtleomoist-daily-moisturizing-cream",
+      "productName": "Qtleomoist Daily Moisturizing Cream",
+      "category": "Face Creams",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 140464,
+      "sha256": "12920e336ca0d6c455192c676b3cf8dd696b607ef9739b335e8451cc7ca82b09",
+      "dhash": "03331333368ccacf",
+      "ahash": "1f7f1f7f7f3f1800",
+      "exactDuplicatesSkipped": [
+        "WhatsApp Image 2026-12-03 at 7.53.29 AM (2).jpeg"
+      ]
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.28 AM (1).jpeg",
+      "canonicalAsset": "src/assets/catalog/ideglow-skin-lightening-face-wash.jpg",
+      "productSlug": "ideglow-skin-lightening-face-wash",
+      "productName": "Ideglow Skin Lightening Face Wash",
+      "category": "Face Wash",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 125873,
+      "sha256": "88719e78d51b97cb1d17a9c282e35584fd32556bcc460d85d339dba2e9869b87",
+      "dhash": "029289a98da72a86",
+      "ahash": "1f3f3f3b3f3f5d0c",
+      "exactDuplicatesSkipped": [
+        "WhatsApp Image 2026-12-03 at 7.53.28 AM (3).jpeg"
+      ]
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.28 AM (4).jpeg",
+      "canonicalAsset": "src/assets/catalog/beyoshade-moist-hydra-soothing-gel-jar.jpg",
+      "productSlug": "beyoshade-moist-hydra-soothing-gel",
+      "productName": "Beyoshade Moist Hydra Soothing Gel",
+      "category": "Face Creams",
+      "imageRole": "packaging-and-ingredients-view",
+      "dimensions": "1280x768",
+      "aspectRatio": 1.6667,
+      "bytes": 145660,
+      "sha256": "96e7bfa879a7cea41c5802e387aee66b4c82c265121bbde2f15b3a58ab56e3ba",
+      "dhash": "9b993b61686175d6",
+      "ahash": "bff3f7c3c1c0c080",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.28 AM (5).jpeg",
+      "canonicalAsset": "src/assets/catalog/pellegard-c-vitamin-c-serum.jpg",
+      "productSlug": "pellegard-c-advance-face-serum",
+      "productName": "Pellegard-C Skin Lightening & Brightening Serum",
+      "category": "Face Serums",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 106883,
+      "sha256": "2ad0d026c7ad99a9ef8274b496c16f6d781befffb4184dc305e39382e953d728",
+      "dhash": "3a1a9858d2cecc1b",
+      "ahash": "f1f7f7f7171d1b00",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.28 AM (6).jpeg",
+      "canonicalAsset": "src/assets/catalog/solagard-nanogel-spf-50.jpg",
+      "productSlug": "solagard-nanogel-spf-50",
+      "productName": "Solagard Nanogel SPF 50+ & PA+++",
+      "category": "Sun Protection",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 116545,
+      "sha256": "246091afcc3bbaf6324fb0c07f5026d8a7ac686154323b919936c84bead32b4d",
+      "dhash": "ca09042d0da7cc19",
+      "ahash": "9f3f0b3b3f2f9d00",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.28 AM.jpeg",
+      "canonicalAsset": "src/assets/catalog/keraleo-hair-mask.jpg",
+      "productSlug": "keraleo-hair-mask",
+      "productName": "Keraleo Hair Mask",
+      "category": "Haircare",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 127884,
+      "sha256": "5b43ec4a550e5bc5b6f6677335a9857109d0a12955d64928c2bd3cdac13cad09",
+      "dhash": "642424a484042424",
+      "ahash": "cf6f0f0f0f0f0f0f",
+      "exactDuplicatesSkipped": [
+        "WhatsApp Image 2026-12-03 at 7.53.28 AM (2).jpeg"
+      ]
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.29 AM (1).jpeg",
+      "canonicalAsset": "src/assets/catalog/glyebon-ultra-depigmenting-serum.jpg",
+      "productSlug": "glyebon-ultra-depigmenting-serum",
+      "productName": "Glyebon Ultra De-Pigmenting Serum",
+      "category": "Face Serums",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 136732,
+      "sha256": "73d6d169cd1e622b1859be99109bf6c468e2d5d657c0cb811aaec75720904aab",
+      "dhash": "1a180c0c148d0d0a",
+      "ahash": "7f7f3f3f3f3f3f00",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.29 AM (3).jpeg",
+      "canonicalAsset": "src/assets/catalog/beyoxi-c-effervescent-tablets.jpg",
+      "productSlug": "beyoxi-c-effervescent-tablets",
+      "productName": "Beyoxi-C Effervescent Tablets",
+      "category": "Nutraceuticals",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 166546,
+      "sha256": "d8191fb2a0a966bf4b0499169a85762efcf4f30ed42f98c7757ee5c5d6ab488e",
+      "dhash": "b79f9f9e9c9c9808",
+      "ahash": "f0b0b0b039f1f100",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.29 AM.jpeg",
+      "canonicalAsset": "src/assets/catalog/beyoshade-moist-hydra-soothing-gel.jpg",
+      "productSlug": "beyoshade-moist-hydra-soothing-gel",
+      "productName": "Beyoshade Moist Hydra Soothing Gel",
+      "category": "Face Creams",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 136658,
+      "sha256": "3f6fbf2e5bba5ae1a7026eeff2736b03658f4a849d26853318a4b2b5d6f61864",
+      "dhash": "62b284143402ac3b",
+      "ahash": "ffff0f0f2f0f0060",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.30 AM (1).jpeg",
+      "canonicalAsset": "src/assets/catalog/beyoshade-sunscreen-serum-spf-50.jpg",
+      "productSlug": "beyoshade-sunscreen-serum-spf-50",
+      "productName": "Beyoshade Sunscreen Serum SPF 50 PA++++",
+      "category": "Sun Protection",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x722",
+      "aspectRatio": 1.7729,
+      "bytes": 107032,
+      "sha256": "c4f923a839a3522704ee50b8fbab8a06ec378857b3c11d0210571bf493b1c4d0",
+      "dhash": "3890881852de1c1f",
+      "ahash": "f3b717f7379ff100",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.30 AM (2).jpeg",
+      "canonicalAsset": "src/assets/catalog/halopad-cream-rx.jpg",
+      "productSlug": "halopad-cream",
+      "productName": "Halopad Cream (Halobetasol Propionate 0.05% w/w)",
+      "category": "Prescription Dermatology",
+      "imageRole": "rx-packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 124087,
+      "sha256": "c17f4cfb34d8c1e2e74b3d4a5b0851a6b668869e6d74300f2c3b3368bff98904",
+      "dhash": "646c2818c48c280c",
+      "ahash": "ffcffb7f0f19fb00",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.30 AM (3).jpeg",
+      "canonicalAsset": "src/assets/catalog/ideglow-skin-brightening-serum.jpg",
+      "productSlug": "ideglow-skin-brightening-serum",
+      "productName": "Ideglow Skin Brightening Serum",
+      "category": "Face Serums",
+      "imageRole": "promotional-and-packaging",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 109886,
+      "sha256": "adb086abf21913cc831376135f1a1de6fbd97cc9ba29bc4bf6facc2fb56a89f7",
+      "dhash": "bc181a9a98191033",
+      "ahash": "fbf1f1b1f1f3f700",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.30 AM (4).jpeg",
+      "canonicalAsset": "src/assets/catalog/keraleo-max-hair-therapy-serum.jpg",
+      "productSlug": "keraleo-max-hair-therapy-serum",
+      "productName": "Keraleo-Max Hair Therapy Serum",
+      "category": "Haircare",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 118539,
+      "sha256": "74afede5feff52f93b2b7cdecda9fb8057ddf20bf286a2b85bcea040340f9f83",
+      "dhash": "6616361696869626",
+      "ahash": "00fcfcfcfc1cbc00",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.30 AM.jpeg",
+      "canonicalAsset": "src/assets/catalog/keraleo-kb-dandruff-control-shampoo.jpg",
+      "productSlug": "keraleo-kb-shampoo",
+      "productName": "Keraleo KB Dandruff Control Shampoo",
+      "category": "Haircare",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 150639,
+      "sha256": "b8e61b81c8b156f897937eb9d980ad02be2f2acc27698f04fabbd94ed6c0634c",
+      "dhash": "0a280c241e84a4bb",
+      "ahash": "3f3f7f3f3f1f2f20",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.31 AM (1).jpeg",
+      "canonicalAsset": "src/assets/catalog/beyoxi-plus-capsules.jpg",
+      "productSlug": "beyoxi-plus-capsules",
+      "productName": "Beyoxi-plus Capsules",
+      "category": "Nutraceuticals",
+      "imageRole": "packaging-and-composition-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 147681,
+      "sha256": "d4256ac8f192355574aee269259035e364c9fb70ccd972dc2cc631105166209a",
+      "dhash": "1ca8a18184a4040f",
+      "ahash": "ff1f0f0f0f0f1f00",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.31 AM (2).jpeg",
+      "canonicalAsset": "src/assets/catalog/glyebon-acne-free-face-wash-gel.jpg",
+      "productSlug": "glyebon-acne-free-face-wash-gel",
+      "productName": "Glyebon Acne Free Face Wash Gel",
+      "category": "Face Wash",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 137603,
+      "sha256": "fb6c82ea9c55a6f7b27906b3c36cb308c2494624b0bf7922f3af4668ee134fae",
+      "dhash": "0e2c0828a2b08886",
+      "ahash": "7f7f1f3f3f3f1f00",
+      "exactDuplicatesSkipped": [
+        "WhatsApp Image 2026-12-03 at 7.53.31 AM (2) - Copy.jpeg"
+      ]
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.31 AM (3).jpeg",
+      "canonicalAsset": "src/assets/catalog/keraleo-forte-capsules.jpg",
+      "productSlug": "keraleo-forte-capsules",
+      "productName": "Keraleo-Forte Capsules",
+      "category": "Nutraceuticals",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 157538,
+      "sha256": "b0dfba6524b5642066a96f6e2a8445ee3f785e47285042f26def2725c916be79",
+      "dhash": "1b9bcb2fafaf9a1f",
+      "ahash": "ffbf1f7e7ebc3000",
+      "exactDuplicatesSkipped": [
+        "WhatsApp Image 2026-12-03 at 7.53.31 AM (3) - Copy.jpeg"
+      ]
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.31 AM.jpeg",
+      "canonicalAsset": "src/assets/catalog/pellegard-ue-under-eye-cream.jpg",
+      "productSlug": "pellegard-ue-under-eye-cream",
+      "productName": "Pellegard-UE Under Eye Cream",
+      "category": "Face Creams",
+      "imageRole": "packaging-and-info-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 137061,
+      "sha256": "2c5e5ededaff040ee3ba87530824cdab355271929b06de248fce3c316076a16c",
+      "dhash": "0b0a341414020c93",
+      "ahash": "3f7b7f393f3f0f24",
+      "exactDuplicatesSkipped": []
+    },
+    {
+      "sourceFilename": "WhatsApp Image 2026-12-03 at 7.53.32 AM.jpeg",
+      "canonicalAsset": "src/assets/catalog/keraleo-tablets.jpg",
+      "productSlug": "keraleo-tablets",
+      "productName": "Keraleo Tablets",
+      "category": "Nutraceuticals",
+      "imageRole": "packaging-and-composition-sheet",
+      "dimensions": "1280x853",
+      "aspectRatio": 1.5006,
+      "bytes": 151812,
+      "sha256": "c6c3632bbed040bf2ebad02147967f859df5e4c61f4611caa774fa6def86e3ab",
+      "dhash": "3c888888c8c4060d",
+      "ahash": "ffbf9f8f0f0f3f00",
+      "exactDuplicatesSkipped": [
+        "WhatsApp Image 2026-12-03 at 7.53.32 AM - Copy.jpeg"
+      ]
+    }
+  ],
+  "unverifiedAssets": []
+}

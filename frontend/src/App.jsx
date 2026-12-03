@@ -1,49 +1,58 @@
-import { BrowserRouter as Router, Routes, Route, useLocation, Navigate } from "react-router-dom";
+import React, { useEffect } from "react";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  useLocation,
+  Navigate,
+} from "react-router-dom";
 import Navbar from "./components/navbar/Navbar";
 import Footer from "./components/footer/Footer";
-import "./App.css";
+import WhatsAppButton from "./components/WhatsAppButton/WhatsAppButton";
 import Home from "./pages/home/Home";
 import Aboutus from "./pages/about/Aboutus";
 import Contact from "./pages/contacts/Contact";
 import Login from "./pages/login/Login";
-import ProductDisplay from "./products/ProductDisplay";
-import WhatsAppButton from "./components/WhatsAppButton/WhatsAppButton";
-import SearchResults from "./components/SearchResults/SearchResults";
 import Testimonial from "./pages/testimonials/Testimonial";
+import ProductCatalogue from "./pages/catalogue/ProductCatalogue";
+import ProductDetail from "./pages/productDetail/ProductDetail";
+import "./App.css";
+
+function ScrollToTop() {
+  const { pathname, hash } = useLocation();
+  useEffect(() => {
+    if (!hash) {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }, [pathname, hash]);
+  return null;
+}
+
 function App() {
   return (
     <Router>
-      <MainLayout />
+      <ScrollToTop />
+      <div className="app-shell">
+        <Navbar />
+        <main className="app-main">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<Aboutus />} />
+            <Route path="/products" element={<ProductCatalogue />} />
+            <Route path="/products/:slug" element={<ProductDetail />} />
+            {/* Preserve legacy routes cleanly */}
+            <Route path="/ProductDisplay" element={<ProductCatalogue />} />
+            <Route path="/search" element={<ProductCatalogue />} />
+            <Route path="/testimonials" element={<Testimonial />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </main>
+        <WhatsAppButton />
+        <Footer />
+      </div>
     </Router>
-  );
-}
-
-function MainLayout() {
-  const location = useLocation();
-
-  // For now — no admin panel, so always show Navbar/Footer
-  const isAdminRoute = false;
-
-  return (
-    <>
-      {!isAdminRoute && <Navbar />}
-
-      <Routes>
-        {/* 🌐 Public Routes */}
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<Aboutus />} />
-        <Route path="/contact" element={<Contact />} />
-        <Route path="/login" element={<Login />} />
-        <Route path="/ProductDisplay" element={<ProductDisplay />} />
-        <Route path="/search" element={<SearchResults />} />
-        <Route path="/testimonials" element={<Testimonial />} />
-        {/* 🚫 Redirect invalid paths */}
-        <Route path="*" element={<Navigate to="/" replace />} />
-      </Routes>
-
-      {!isAdminRoute && <WhatsAppButton />}
-      {!isAdminRoute && <Footer />}
-    </>
   );
 }
 

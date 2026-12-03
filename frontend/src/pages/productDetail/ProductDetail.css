@@ -1,0 +1,335 @@
+.lg-breadcrumb-bar {
+  background-color: var(--bg-canvas);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-block: 0.9rem;
+}
+
+.lg-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.lg-breadcrumb a:hover {
+  color: var(--accent-forest);
+  text-decoration: underline;
+}
+
+.lg-breadcrumb [aria-current="page"] {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.lg-detail-main {
+  padding-top: clamp(2.5rem, 4vw, 3.75rem);
+}
+
+.lg-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 5vw, 4.25rem);
+  align-items: start;
+}
+
+.lg-detail-gallery {
+  position: sticky;
+  top: calc(var(--nav-height) + 24px);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.lg-detail-stage {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--bg-sand);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-md);
+  aspect-ratio: 3 / 2;
+}
+
+.lg-detail-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.lg-detail-zoom-btn {
+  position: absolute;
+  right: 0.9rem;
+  bottom: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.lg-detail-zoom-btn:hover {
+  background-color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.lg-detail-thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.lg-detail-thumb {
+  width: 96px;
+  height: 66px;
+  padding: 0;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 2px solid var(--border-subtle);
+  background-color: var(--bg-sand);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.lg-detail-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lg-detail-thumb.is-active {
+  border-color: var(--accent-forest);
+}
+
+/* Info Column */
+.lg-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.lg-detail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.lg-detail-size {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: 0.28rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+}
+
+.lg-detail-title {
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  line-height: 1.12;
+}
+
+.lg-detail-desc {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+.lg-detail-block {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.lg-detail-block h2 {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-sage);
+  margin-bottom: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.lg-ingredient-pills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.lg-ingredient-pills li {
+  padding: 0.42rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-sage-tint);
+  border: 1px solid var(--accent-sage-soft);
+  color: var(--accent-forest);
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.lg-benefits-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.lg-benefits-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.94rem;
+  color: var(--text-primary);
+}
+
+.lg-benefits-list svg {
+  margin-top: 0.22rem;
+  color: var(--accent-forest);
+  flex-shrink: 0;
+}
+
+.lg-detail-usage p {
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+
+.lg-detail-storage {
+  margin-top: 0.65rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.lg-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  padding-top: 0.5rem;
+}
+
+.lg-related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.lg-not-found {
+  text-align: center;
+  padding-block: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Native <dialog> Zoom Lightbox */
+.lg-zoom-dialog {
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: transparent;
+  max-width: min(1100px, 94vw);
+  max-height: 92svh;
+  overflow: visible;
+}
+
+.lg-zoom-dialog::backdrop {
+  background-color: rgba(15, 29, 23, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.lg-zoom-dialog__inner {
+  position: relative;
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.lg-zoom-dialog__close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background-color: rgba(255, 255, 255, 0.96);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.lg-zoom-dialog__img {
+  max-height: 78svh;
+  width: auto;
+  max-width: 100%;
+  border-radius: var(--radius-md);
+  margin-inline: auto;
+}
+
+.lg-zoom-dialog__caption {
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 960px) {
+  .lg-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lg-detail-gallery {
+    position: static;
+  }
+
+  .lg-related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .lg-related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lg-detail-actions .lg-btn {
+    width: 100%;
+  }
+
+  .lg-detail-thumb {
+    width: 78px;
+    height: 54px;
+  }
+
+  .lg-detail-zoom-btn {
+    right: 0.6rem;
+    bottom: 0.6rem;
+    padding: 0.42rem 0.75rem;
+    font-size: 0.75rem;
+  }
+}

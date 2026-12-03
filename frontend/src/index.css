@@ -1,16 +1,317 @@
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: #f8f9fa;
-  color: #333;
+/* ==========================================================================
+   LeoGard Pharmaceuticals — Editorial Dermatology Design System
+   ========================================================================== */
+
+:root {
+  /* Palette */
+  --bg-canvas: #faf9f6;
+  --bg-surface: #ffffff;
+  --bg-sage-tint: #f1f5f1;
+  --bg-sand: #f4f1eb;
+  --bg-forest-deep: #152b22;
+
+  --accent-forest: #1e3f32;
+  --accent-forest-hover: #152e24;
+  --accent-sage: #4e7260;
+  --accent-sage-light: #7c9b8b;
+  --accent-sage-soft: #dce6df;
+  --accent-gold: #b39359;
+
+  --text-primary: #18231e;
+  --text-secondary: #4c5c54;
+  --text-muted: #708077;
+  --text-on-dark: #f7f9f7;
+  --text-on-dark-muted: #c2d1c8;
+
+  --border-subtle: rgba(30, 63, 50, 0.1);
+  --border-strong: rgba(30, 63, 50, 0.2);
+
+  /* Clinical Rx Notice */
+  --rx-bg: #fdf3f3;
+  --rx-border: #e6b8bc;
+  --rx-text: #8b2635;
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --nav-height: 80px;
+  --section-py: clamp(4.5rem, 7vw, 7rem);
+
+  /* Radii & Elevation */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 10px rgba(24, 35, 30, 0.04);
+  --shadow-md: 0 10px 30px rgba(24, 35, 30, 0.06);
+  --shadow-lg: 0 20px 50px rgba(24, 35, 30, 0.1);
+
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-smooth: 320ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-h1, h2, h3 {
-  margin: 0 0 10px;
-  color: #004080; /* pharma blue */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 24px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text-primary);
+  background-color: var(--bg-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --container-max: 1400px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --nav-height: 68px;
+  }
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  color: var(--text-secondary);
 }
 
 a {
-  text-decoration: none;
   color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-sage);
+  outline-offset: 3px;
+}
+
+/* Shared Layout Primitives */
+.lg-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.lg-section {
+  padding-block: var(--section-py);
+}
+
+.lg-section--sage {
+  background-color: var(--bg-sage-tint);
+}
+
+.lg-section--white {
+  background-color: var(--bg-surface);
+}
+
+.lg-section--sand {
+  background-color: var(--bg-sand);
+}
+
+.lg-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-sage);
+  margin-bottom: 0.85rem;
+}
+
+.lg-eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background-color: var(--accent-sage);
+}
+
+.lg-heading {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.lg-lead {
+  font-size: clamp(0.98rem, 1.4vw, 1.1rem);
+  color: var(--text-secondary);
+  max-width: 62ch;
+}
+
+.lg-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: clamp(2rem, 4vw, 3.25rem);
+}
+
+/* Buttons */
+.lg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.7rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-fast),
+    color var(--transition-fast), border-color var(--transition-fast),
+    transform var(--transition-fast), box-shadow var(--transition-fast);
+  white-space: nowrap;
+}
+
+.lg-btn:active {
+  transform: translateY(1px);
+}
+
+.lg-btn--primary {
+  background-color: var(--accent-forest);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(30, 63, 50, 0.18);
+}
+
+.lg-btn--primary:hover {
+  background-color: var(--accent-forest-hover);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(30, 63, 50, 0.24);
+}
+
+.lg-btn--outline {
+  background-color: transparent;
+  color: var(--accent-forest);
+  border-color: var(--border-strong);
+}
+
+.lg-btn--outline:hover {
+  background-color: var(--bg-sage-tint);
+  border-color: var(--accent-forest);
+  color: var(--accent-forest);
+}
+
+.lg-btn--ghost {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: var(--accent-forest);
+  border-color: var(--border-subtle);
+}
+
+.lg-btn--ghost:hover {
+  background-color: #ffffff;
+  border-color: var(--accent-forest);
+}
+
+.lg-btn--sm {
+  padding: 0.6rem 1.15rem;
+  font-size: 0.84rem;
+}
+
+/* Badges */
+.lg-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.7rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background-color: var(--bg-sage-tint);
+  color: var(--accent-forest);
+  border: 1px solid var(--accent-sage-soft);
+}
+
+.lg-badge--rx {
+  background-color: var(--rx-bg);
+  color: var(--rx-text);
+  border-color: var(--rx-border);
+}
+
+/* Rx Medical Disclaimer Callout */
+.lg-rx-disclaimer {
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  background-color: var(--rx-bg);
+  border: 1px solid var(--rx-border);
+  color: var(--rx-text);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.lg-rx-disclaimer strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
